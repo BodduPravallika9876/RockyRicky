@@ -8,7 +8,7 @@ public class JenkinsPracticeTest {
 	public void jenkinsPracticetest() {
 		Reporter.log("Hii jenkins......",true);
 		Reporter.log("BYE JENKINS",true);
-		Reporter.log("endi ra edii....");
+		Reporter.log("endi ra edii....",true);
 		
 	}
 
